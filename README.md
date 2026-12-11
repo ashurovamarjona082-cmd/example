@@ -1,0 +1,2 @@
+# example
+misol uchun orgatvobman
